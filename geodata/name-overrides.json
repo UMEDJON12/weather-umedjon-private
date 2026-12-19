@@ -1,0 +1,25 @@
+{
+  "1220747": {
+    "ru": "Бохтар",
+    "tg": "Бохтар",
+    "source": "https://data.stat.tj/Home/show/348?lang=ru",
+    "note": "Modern city name; older GeoNames ru preferred name is Курган Тюбе."
+  },
+  "1221194": {
+    "tg": "Кӯлоб",
+    "source": "https://data.stat.tj/Home/show/348?lang=ru",
+    "note": "Cyrillic display name already present in the GeoNames alternative names; fixes Latin default language tag."
+  },
+  "8220958": {
+    "ru": "Кушониён",
+    "tg": "Кушониён",
+    "source": "https://data.stat.tj/Home/show/348?lang=ru",
+    "note": "Modern district label; coordinates and administrative identity unchanged."
+  },
+  "8221250": {
+    "ru": "Джалолиддини Балхи",
+    "tg": "Ҷалолиддини Балхӣ",
+    "source": "https://khovar.tj/rus/2017/01/letopis-lidera-natsii-2016/",
+    "note": "Former Kolkhozobod / Rumi district; modern district name. Alternative Latin search spelling is verified by the existing Rumi District identity. Coordinates unchanged."
+  }
+}

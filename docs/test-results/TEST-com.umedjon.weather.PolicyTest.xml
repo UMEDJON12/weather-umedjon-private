@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.umedjon.weather.PolicyTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-03T15:37:25.122Z" hostname="31eca0b1a568" time="0.002">
+  <properties/>
+  <testcase name="quietHoursCrossMidnightAndDayBoundary" classname="com.umedjon.weather.PolicyTest" time="0.0"/>
+  <testcase name="retryAfterIsBoundedAndSupportsHttpDate" classname="com.umedjon.weather.PolicyTest" time="0.001"/>
+  <testcase name="tajikSearchVariantsAndDiacriticsNormalize" classname="com.umedjon.weather.PolicyTest" time="0.0"/>
+  <testcase name="coordinateKeysRemainStableAcrossLocaleChanges" classname="com.umedjon.weather.PolicyTest" time="0.001"/>
+  <testcase name="coordinatesRejectNonFiniteAndOutOfRange" classname="com.umedjon.weather.PolicyTest" time="0.0"/>
+  <testcase name="clockRollbackDoesNotMakeCacheFreshForever" classname="com.umedjon.weather.PolicyTest" time="0.0"/>
+  <testcase name="unitsAreConvertedFromCanonicalValues" classname="com.umedjon.weather.PolicyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

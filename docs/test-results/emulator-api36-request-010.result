@@ -1,0 +1,1 @@
+{"exit_code": 1, "stdout": "Performing Push Install\nError: device is still booting.\n", "stderr": "/workspace/scratch/ed22d17aaa59/downloaded/Weather-UMEDJON-v1.0.0.apk: 1 file pushed, 0 skipped. 479.6 MB/s (2755716 bytes in 0.005s)\n"}

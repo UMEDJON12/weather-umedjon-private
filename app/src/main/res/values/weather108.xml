@@ -1,0 +1,23 @@
+<resources>
+    <string name="live_preview_open">Прослушать звуки природы</string>
+    <string name="live_preview_title">Звуки природы</string>
+    <string name="live_preview_intro">Все звуки, которые используются в живой погоде. Прослушивание не включает живую погоду и не изменяет её настройки. Каждый звук остановится автоматически примерно через 15 секунд, кнопкой «Остановить» или при выходе с этого экрана.</string>
+    <string name="live_preview_volume">Громкость прослушивания</string>
+    <string name="live_preview_volume_value">Громкость прослушивания, %1$d процентов</string>
+    <string name="preview_play">Прослушать</string>
+    <string name="preview_stop">Остановить</string>
+    <string name="preview_play_named">%1$s, прослушать</string>
+    <string name="preview_stop_named">%1$s, остановить</string>
+    <string name="preview_state_playing">Идёт прослушивание</string>
+    <string name="preview_state_stopped">Остановлено</string>
+    <string name="nature_birds_title">Пение птиц</string>
+    <string name="nature_birds_summary">Ясная или малооблачная погода днём при слабом ветре.</string>
+    <string name="nature_rain_title">Звук дождя</string>
+    <string name="nature_rain_summary">Морось, дождь, ледяной дождь и ливни.</string>
+    <string name="nature_wind_title">Звук ветра</string>
+    <string name="nature_wind_summary">Облачность, туман, ночь и сильный ветер. Зимой используется для снегопада — «зимний ветер».</string>
+    <string name="nature_storm_title">Дождь с громом</string>
+    <string name="nature_storm_summary">Гроза, сильная гроза и град: дождь с приглушённым громом.</string>
+    <string name="nature_extra_title">Дополнительный звук природы</string>
+    <string name="nature_extra_summary">Дополнительный звук, подключённый к живой погоде.</string>
+</resources>

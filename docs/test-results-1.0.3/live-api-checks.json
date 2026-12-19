@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "short",
+    "status": 200,
+    "timezone": "Asia/Dushanbe",
+    "days": 7,
+    "hours": 168,
+    "current": true
+  },
+  {
+    "kind": "long",
+    "status": 200,
+    "timezone": "Asia/Dushanbe",
+    "days": 16,
+    "hours": 384,
+    "current": false
+  }
+]

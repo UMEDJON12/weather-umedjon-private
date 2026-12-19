@@ -1,0 +1,12 @@
+<resources>
+    <string name="refresh_wait_minutes">Погода недавно проверена. До следующего обновления не более %1$d мин.</string>
+    <string name="timeout">Погодный сервис не ответил вовремя. Попробуйте обновить позже.</string>
+    <string name="dns_error">Не удалось найти сетевой адрес погодного сервиса. Попробуйте обновить позже.</string>
+    <string name="saved_forecast">Показан сохранённый прогноз.</string>
+    <string name="cached_at">Показан сохранённый прогноз. Последнее обновление %1$s.</string>
+    <string name="location_district">Район %1$s</string>
+    <string name="location_region">Регион %1$s</string>
+    <string name="location_country">Страна %1$s</string>
+    <string name="offline">Нет подключения к интернету.</string>
+    <string name="retry_available">Теперь можно повторить обновление.</string>
+</resources>

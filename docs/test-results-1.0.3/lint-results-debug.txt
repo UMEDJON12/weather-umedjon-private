@@ -1,0 +1,331 @@
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/build.gradle.kts:47: Warning: A newer version of androidx.core:core-ktx than 1.16.0 is available: 1.19.1 [GradleDependency]
+    implementation("androidx.core:core-ktx:1.16.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/WeatherIcon.kt:21: Warning: Avoid object allocations during draw/layout operations (preallocate and reuse instead) [DrawAllocation]
+                val moon=Path().apply { addCircle(55f,39f,23f,Path.Direction.CW) }
+                         ~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/WeatherIcon.kt:22: Warning: Avoid object allocations during draw/layout operations (preallocate and reuse instead) [DrawAllocation]
+                moon.op(Path().apply { addCircle(65f,30f,21f,Path.Direction.CW) },Path.Op.DIFFERENCE)
+                        ~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/WeatherIcon.kt:30: Warning: Avoid object allocations during draw/layout operations (preallocate and reuse instead) [DrawAllocation]
+        if(code>=95) { p.color=Color.rgb(255,207,105);val bolt=Path().apply { moveTo(56f,65f);lineTo(42f,85f);lineTo(53f,85f);lineTo(47f,98f);lineTo(70f,77f);lineTo(57f,77f);close() };canvas.drawPath(bolt,p) }
+                                                               ~~~~~~
+
+   Explanation for issues of type "DrawAllocation":
+   You should avoid allocating objects during a drawing or layout operation.
+   These are called frequently, so a smooth UI can be interrupted by garbage
+   collection pauses caused by the object allocations.
+
+   The way this is generally handled is to allocate the needed objects up
+   front and to reuse them for each drawing operation.
+
+   Some methods allocate memory on your behalf (such as Bitmap.create), and
+   these should be handled in the same way.
+
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:3: Warning: The resource R.string.home appears to be unused [UnusedResources]
+ <string name="home">Погода</string>
+         ~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:18: Warning: The resource R.string.search_help appears to be unused [UnusedResources]
+ <string name="search_help">Каталог Таджикистана работает без интернета. Поиск по миру выполняется после паузы при вводе от 3 букв.</string>
+         ~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:19: Warning: The resource R.string.local_results appears to be unused [UnusedResources]
+ <string name="local_results">Таджикистан — локальный каталог</string>
+         ~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:22: Warning: The resource R.string.more_results appears to be unused [UnusedResources]
+ <string name="more_results">Показаны первые 80 результатов. Уточните название.</string>
+         ~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:33: Warning: The resource R.string.updated appears to be unused [UnusedResources]
+ <string name="updated">Получено: %1$s</string>
+         ~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:34: Warning: The resource R.string.model_time appears to be unused [UnusedResources]
+ <string name="model_time">Время погодной модели: %1$s</string>
+         ~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:43: Warning: The resource R.string.current appears to be unused [UnusedResources]
+ <string name="current">Сейчас</string>
+         ~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:62: Warning: The resource R.string.hourly_next appears to be unused [UnusedResources]
+ <string name="hourly_next">Почасовой прогноз — следующие дни</string>
+         ~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:127: Warning: The resource R.string.notify_temp_event appears to be unused [UnusedResources]
+ <string name="notify_temp_event">Завтра: изменение максимума на %1$s</string>
+         ~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:142: Warning: The resource R.string.widget_open appears to be unused [UnusedResources]
+ <string name="widget_open">Открыть погоду: %1$s</string>
+         ~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:146: Warning: The resource R.string.settlement appears to be unused [UnusedResources]
+ <string name="settlement">Населённый пункт</string>
+         ~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:149: Warning: The resource R.string.admin_area appears to be unused [UnusedResources]
+ <string name="admin_area">Административная территория</string>
+         ~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:150: Warning: The resource R.string.district_unknown appears to be unused [UnusedResources]
+ <string name="district_unknown">Район не указан в источнике</string>
+         ~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:157: Warning: The resource R.string.percent appears to be unused [UnusedResources]
+ <string name="percent">%1$s процентов</string>
+         ~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:158: Warning: The resource R.string.mm appears to be unused [UnusedResources]
+ <string name="mm">%1$s миллиметров</string>
+         ~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:159: Warning: The resource R.string.cm appears to be unused [UnusedResources]
+ <string name="cm">%1$s сантиметров</string>
+         ~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:160: Warning: The resource R.string.km appears to be unused [UnusedResources]
+ <string name="km">%1$s километров</string>
+         ~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:161: Warning: The resource R.string.deg_c appears to be unused [UnusedResources]
+ <string name="deg_c">%1$s градусов Цельсия</string>
+         ~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:163: Warning: The resource R.string.speed_kmh appears to be unused [UnusedResources]
+ <string name="speed_kmh">%1$s километров в час</string>
+         ~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:164: Warning: The resource R.string.speed_ms appears to be unused [UnusedResources]
+ <string name="speed_ms">%1$s метров в секунду</string>
+         ~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:165: Warning: The resource R.string.speed_mph appears to be unused [UnusedResources]
+ <string name="speed_mph">%1$s миль в час</string>
+         ~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:166: Warning: The resource R.string.value_hpa appears to be unused [UnusedResources]
+ <string name="value_hpa">%1$s гектопаскалей</string>
+         ~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:167: Warning: The resource R.string.value_mmhg appears to be unused [UnusedResources]
+ <string name="value_mmhg">%1$s миллиметров ртутного столба</string>
+         ~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:209: Warning: The resource R.string.country_catalog appears to be unused [UnusedResources]
+ <string name="country_catalog">Каталог страны</string>
+         ~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:221: Warning: The resource R.string.catalog_offline appears to be unused [UnusedResources]
+ <string name="catalog_offline">Локальный каталог: %1$d объектов</string>
+         ~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:230: Warning: The resource R.string.territories appears to be unused [UnusedResources]
+ <string name="territories">Территории и населённые пункты</string>
+         ~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:234: Warning: The resource R.string.coordinates_short appears to be unused [UnusedResources]
+ <string name="coordinates_short">Координаты</string>
+         ~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:235: Warning: The resource R.string.location_short appears to be unused [UnusedResources]
+ <string name="location_short">Моё место</string>
+         ~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:242: Warning: The resource R.string.hour_details appears to be unused [UnusedResources]
+ <string name="hour_details">Погода по часам</string>
+         ~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/res/values/strings.xml:250: Warning: The resource R.string.search_help_102 appears to be unused [UnusedResources]
+ <string name="search_help_102">Поиск по загруженным каталогам начинается с первой буквы. Онлайн-поиск — после паузы от 3 букв. Можно выбрать страну и территорию из списка.</string>
+         ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/PickerViews.kt:41: Warning: Custom view LocationPicker is missing constructor used by tools: (Context) or (Context,AttributeSet) or (Context,AttributeSet,int) [ViewConstructor]
+class LocationPicker(
+      ~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/PickerViews.kt:139: Warning: Custom view CountryChooser is missing constructor used by tools: (Context) or (Context,AttributeSet) or (Context,AttributeSet,int) [ViewConstructor]
+class CountryChooser(c:Context,scope:CoroutineScope,catalog:Catalog,current:String="",selected:(Country?)->Unit):LinearLayout(c) {
+      ~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/WeatherViews.kt:11: Warning: Custom view MetricCell is missing constructor used by tools: (Context) or (Context,AttributeSet) or (Context,AttributeSet,int) [ViewConstructor]
+class MetricCell(c:Context,label:String):LinearLayout(c) {
+      ~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/WeatherViews.kt:21: Warning: Custom view HoursStrip is missing constructor used by tools: (Context) or (Context,AttributeSet) or (Context,AttributeSet,int) [ViewConstructor]
+class HoursStrip(c:Context,private val clicked:(java.time.LocalDate)->Unit):RecyclerView(c) {
+      ~~~~~~~~~~
+
+   Explanation for issues of type "ViewConstructor":
+   Some layout tools (such as the Android layout editor) need to find a
+   constructor with one of the following signatures:
+   * View(Context context)
+   * View(Context context, AttributeSet attrs)
+   * View(Context context, AttributeSet attrs, int defStyle)
+
+   If your custom view needs to perform initialization which does not apply
+   when used in a layout editor, you can surround the given code with a check
+   to see if View#isInEditMode() is false, since that method will return false
+   at runtime but true within a user interface editor.
+
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/Background.kt:86: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+        val editor=s.prefs.edit();s.prefs.all.filterKeys { it.startsWith("sent_") }.forEach { (k,v)->if((v as? String)?.toLongOrNull()?.let { it<cutoff }!=false)editor.remove(k) };editor.apply()
+                   ~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/Catalog.kt:157: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+            if(!prefs.edit().putString("path_$country",next.name).putString("previous_$country",old).commit()) { next.delete();throw CatalogException(R.string.catalog_failed) }
+                ~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/Catalog.kt:199: Warning: Use the KTX extension function SQLiteDatabase.transaction instead? [UseKtx]
+            schema(db);db.beginTransaction()
+                       ~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:165: Warning: Use the KTX extension property View.isVisible instead? [UseKtx]
+            fun expansionState() { ViewCompat.setStateDescription(expand,getString(if(extras.visibility==View.VISIBLE)R.string.expanded else R.string.collapsed)) }
+                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:166: Warning: Use the KTX extension property View.isVisible instead? [UseKtx]
+            expand.setOnClickListener { extras.visibility=if(extras.visibility==View.VISIBLE)View.GONE else View.VISIBLE;settings.put("details_open",extras.visibility==View.VISIBLE);expansionState() };expansionState();body.addView(extras)
+                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:166: Warning: Use the KTX extension property View.isVisible instead? [UseKtx]
+            expand.setOnClickListener { extras.visibility=if(extras.visibility==View.VISIBLE)View.GONE else View.VISIBLE;settings.put("details_open",extras.visibility==View.VISIBLE);expansionState() };expansionState();body.addView(extras)
+                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:166: Warning: Use the KTX extension property View.isVisible instead? [UseKtx]
+            expand.setOnClickListener { extras.visibility=if(extras.visibility==View.VISIBLE)View.GONE else View.VISIBLE;settings.put("details_open",extras.visibility==View.VISIBLE);expansionState() };expansionState();body.addView(extras)
+                                                                                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:393: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+            val e=settings.prefs.edit().clear();keep.forEach { (k,v)->if(v is String)e.putString(k,v) };e.apply();Background.schedule(this);weatherApp.applyTheme();recreate()
+                  ~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:414: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            for((name,url) in listOf("Open-Meteo" to "https://open-meteo.com/","GeoNames" to "https://www.geonames.org/","OpenStreetMap · ODbL" to "https://www.openstreetmap.org/copyright","CC BY 4.0" to "https://creativecommons.org/licenses/by/4.0/"))button(name) { runCatching { startActivity(Intent(Intent.ACTION_VIEW,android.net.Uri.parse(url))) } }
+                                                                                                                                                                                                                                                                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/Storage.kt:14: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    fun put(k:String,v:String) { prefs.edit().putString(k,v).apply() }
+                                 ~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/Storage.kt:15: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    fun put(k:String,v:Boolean) { prefs.edit().putBoolean(k,v).apply() }
+                                  ~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/Storage.kt:16: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    fun put(k:String,v:Int) { prefs.edit().putInt(k,v).apply() }
+                              ~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/Storage.kt:64: Warning: Use the KTX extension function SQLiteDatabase.transaction instead? [UseKtx]
+        writableDatabase.beginTransaction();try { all.forEachIndexed { n,place->writableDatabase.execSQL("UPDATE favorites SET position=? WHERE place_key=?",arrayOf(n,place.key)) };writableDatabase.setTransactionSuccessful() } finally { writableDatabase.endTransaction() }
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/WeatherIcon.kt:16: Warning: Use the KTX extension function Canvas.withTranslation instead? [UseKtx]
+        super.onDraw(canvas);if(code !in setOf(0,1,2,3,45,48,51,53,55,56,57,61,63,65,66,67,71,73,75,77,80,81,82,85,86,95,96,99))return;val scale=minOf(width,height)/100f;canvas.save();canvas.translate((width-100*scale)/2,(height-100*scale)/2);canvas.scale(scale,scale)
+                                                                                                                                                                          ~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/Widgets.kt:25: Warning: Use the KTX function createBitmap instead? [UseKtx]
+            val bitmap=android.graphics.Bitmap.createBitmap(100,100,android.graphics.Bitmap.Config.ARGB_8888)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/Widgets.kt:49: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+    override fun onDeleted(c:Context,ids:IntArray) { val editor=Settings(c).prefs.edit();ids.forEach { editor.remove("widget_$it") };editor.apply() }
+                                                                ~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseKtx":
+   The Android KTX libraries decorates the Android platform SDK as well as
+   various libraries with more convenient extension functions available from
+   Kotlin, allowing you to use default parameters, named parameters, and
+   more.
+
+   Available options:
+
+   **remove-defaults** (default is true):
+   Whether to skip arguments that match the defaults provided by the extension.
+
+   Extensions often provide default values for some of the parameters. For example:
+   ```kotlin
+   fun Path.readLines(charset: Charset = Charsets.UTF_8): List<String> { return Files.readAllLines(this, charset) }
+   ```
+   This lint check will by default automatically omit parameters that match the default, so if your code was calling
+
+   ```kotlin
+   Files.readAllLines(file, Charset.UTF_8)
+   ```
+   lint would replace this with
+   ```kotlin
+   file.readLines()
+   ```
+   rather than
+
+   ```kotlin
+   file.readLines(Charset.UTF_8
+   ```
+   You can turn this behavior off using this option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="remove-defaults" value="true" />
+       </issue>
+   </lint>
+   ```
+
+   **require-present** (default is true):
+   Whether to only offer extensions already available.
+
+   This option lets you only have lint suggest extension replacements if those extensions are already available on the class path (in other words, you're already depending on the library containing the extension method.)
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="require-present" value="true" />
+       </issue>
+   </lint>
+   ```
+
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:179: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            temperature?.text=fmt.temp(c.number("temperature_2m"));condition?.text=fmt.condition(c.number("weather_code"));feels?.text=getString(R.string.feels)+" "+fmt.temp(c.number("apparent_temperature"))
+                                                                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:179: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            temperature?.text=fmt.temp(c.number("temperature_2m"));condition?.text=fmt.condition(c.number("weather_code"));feels?.text=getString(R.string.feels)+" "+fmt.temp(c.number("apparent_temperature"))
+                                                                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:181: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            rangeText?.text=getString(R.string.high)+" "+fmt.temp(hi)+" · "+getString(R.string.low)+" "+fmt.temp(lo)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:181: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            rangeText?.text=getString(R.string.high)+" "+fmt.temp(hi)+" · "+getString(R.string.low)+" "+fmt.temp(lo)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:181: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            rangeText?.text=getString(R.string.high)+" "+fmt.temp(hi)+" · "+getString(R.string.low)+" "+fmt.temp(lo)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:181: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            rangeText?.text=getString(R.string.high)+" "+fmt.temp(hi)+" · "+getString(R.string.low)+" "+fmt.temp(lo)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:181: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            rangeText?.text=getString(R.string.high)+" "+fmt.temp(hi)+" · "+getString(R.string.low)+" "+fmt.temp(lo)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:181: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            rangeText?.text=getString(R.string.high)+" "+fmt.temp(hi)+" · "+getString(R.string.low)+" "+fmt.temp(lo)
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:267: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            if(rows.itemCount==0)updated.text=fmt.date(date)+". "+getString(R.string.no_hours)
+                                              ~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/ed22d17aaa59/WeatherUMEDJON/app/src/main/java/com/umedjon/weather/MainActivity.kt:267: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            if(rows.itemCount==0)updated.text=fmt.date(date)+". "+getString(R.string.no_hours)
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+0 errors, 64 warnings

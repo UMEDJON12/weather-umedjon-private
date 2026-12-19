@@ -1,0 +1,13 @@
+<resources>
+<plurals name="degrees_c"><item quantity="one">%1$s дараҷаи Селсий</item><item quantity="few">%1$s дараҷаи Селсий</item><item quantity="many">%1$s дараҷаи Селсий</item><item quantity="other">%1$s дараҷаи Селсий</item></plurals>
+<plurals name="degrees_f"><item quantity="one">%1$s дараҷаи Фаренгейт</item><item quantity="few">%1$s дараҷаи Фаренгейт</item><item quantity="many">%1$s дараҷаи Фаренгейт</item><item quantity="other">%1$s дараҷаи Фаренгейт</item></plurals>
+<plurals name="percent_value"><item quantity="one">%1$s фоиз</item><item quantity="few">%1$s фоиз</item><item quantity="many">%1$s фоиз</item><item quantity="other">%1$s фоиз</item></plurals>
+<plurals name="speed_kmh_value"><item quantity="one">%1$s километр дар соат</item><item quantity="few">%1$s километр дар соат</item><item quantity="many">%1$s километр дар соат</item><item quantity="other">%1$s километр дар соат</item></plurals>
+<plurals name="speed_ms_value"><item quantity="one">%1$s метр дар сония</item><item quantity="few">%1$s метр дар сония</item><item quantity="many">%1$s метр дар сония</item><item quantity="other">%1$s метр дар сония</item></plurals>
+<plurals name="speed_mph_value"><item quantity="one">%1$s мил дар соат</item><item quantity="few">%1$s мил дар соат</item><item quantity="many">%1$s мил дар соат</item><item quantity="other">%1$s мил дар соат</item></plurals>
+<plurals name="pressure_hpa_value"><item quantity="one">%1$s гектопаскал</item><item quantity="few">%1$s гектопаскал</item><item quantity="many">%1$s гектопаскал</item><item quantity="other">%1$s гектопаскал</item></plurals>
+<plurals name="pressure_mmhg_value"><item quantity="one">%1$s миллиметри сутуни симоб</item><item quantity="few">%1$s миллиметри сутуни симоб</item><item quantity="many">%1$s миллиметри сутуни симоб</item><item quantity="other">%1$s миллиметри сутуни симоб</item></plurals>
+<plurals name="millimeters_value"><item quantity="one">%1$s миллиметр</item><item quantity="few">%1$s миллиметр</item><item quantity="many">%1$s миллиметр</item><item quantity="other">%1$s миллиметр</item></plurals>
+<plurals name="centimeters_value"><item quantity="one">%1$s сантиметр</item><item quantity="few">%1$s сантиметр</item><item quantity="many">%1$s сантиметр</item><item quantity="other">%1$s сантиметр</item></plurals>
+<plurals name="kilometers_value"><item quantity="one">%1$s километр</item><item quantity="few">%1$s километр</item><item quantity="many">%1$s километр</item><item quantity="other">%1$s километр</item></plurals>
+</resources>

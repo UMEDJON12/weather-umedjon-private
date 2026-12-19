@@ -1,0 +1,33 @@
+# Signing & Secrets
+keystore/
+signing/
+keys/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+key.properties
+signing.properties
+signing.json
+local.properties
+google-services.json
+.env
+.env*
+
+# Build & Temp
+build/
+**/build/
+.gradle/
+.cxx/
+tmp/
+out/
+*.apk
+*.aab
+*.zip
+*.log
+
+# Keep required assets & test fixtures
+!app/src/main/assets/**
+!**/tests/**/fixtures/**

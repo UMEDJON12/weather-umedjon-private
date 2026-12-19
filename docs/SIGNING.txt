@@ -1,0 +1,29 @@
+Публичные сведения о подписи
+applicationId com.umedjon.weather
+versionName 1.0.8
+versionCode 9
+minSdk 24
+targetSdk 36
+Alias weather-umedjon
+Сертификат совпадает с фактическим APK 1.0.8; тот же сертификат подписывал более ранние версии
+APK SHA-256 ddcde6e5e8a48c4f2d00c08906929b633934c3aab5d06ebd2956ce2c54dd7cd3
+APK получен 19 декабря 2026 года Release-сборкой Gradle (assembleRelease) из исходного кода 1.0.8; ключ подключён через keystore.properties
+Закрытый ключ и пароли в этом файле не хранятся. Полный приватный пакет содержит signing/Weather-UMEDJON-Signing-Key.p12 и keystore.properties; в публичный архив они не входят.
+
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=UMEDJON, OU=Weather UMEDJON, O=UMEDJON, C=TJ
+Signer #1 certificate SHA-256 digest: f396b2bfc8e5dc74a03681a2abb8e1145d16b981bb97b80c095f8901d8d418d4
+Signer #1 certificate SHA-1 digest: b4470af8c87c3685c0f093a66649447b9aeb9fef
+Signer #1 certificate MD5 digest: 7fddcb59a600f61ed21c4dede873fe6f
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 9cfadc16fdaee43a6fdd7a9e3997ccd17945af9a384042602d6cb0d9b72aea51
+Signer #1 public key SHA-1 digest: db32c01a2c209f2ae22da60435488e8aa55575a9
+Signer #1 public key MD5 digest: d13f225f81d5783d1ecace278ca637fe

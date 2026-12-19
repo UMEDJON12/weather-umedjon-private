@@ -1,0 +1,11 @@
+<resources>
+    <string name="weather_fresh">Обу ҳаво аллакай нав шудааст. Пешгӯии навтарин нишон дода мешавад.</string>
+    <string name="local_api_pause">Барнома дархостҳоро муваққатан маҳдуд кардааст.</string>
+    <string name="local_api_retry">Барнома дархостҳоро муваққатан маҳдуд кардааст. Кӯшиши навбатӣ аз %1$s имконпазир аст.</string>
+    <string name="server_api_retry">Хидмати обу ҳаво дархостҳоро муваққатан маҳдуд кардааст. Кӯшиши навбатӣ аз %1$s имконпазир аст.</string>
+    <string name="api_diagnostics">Омори дархостҳо</string>
+    <string name="api_summary">Имрӯз аз рӯи UTC. Дархостҳои HTTP фиристода шуданд: %1$d. Масрафи тахминӣ: %2$s воҳид. Истифодаи кэш: %3$d. Барнома рад кард: %4$d. Ҷавобҳои 429 аз сервер: %5$d. Масраф аз ҷониби барнома тахминан ҳисоб мешавад.</string>
+    <string name="api_last">Навсозии охирини муваффақи обу ҳаво: %1$s.</string>
+    <string name="api_restriction">%1$s Кӯшиши навбатӣ аз %2$s имконпазир аст.</string>
+    <string name="api_no_restriction">Ҳоло маҳдудияти муваққатӣ нест.</string>
+</resources>

@@ -1,0 +1,59 @@
+{
+  "source": "https://download.geonames.org/export/dump/TJ.zip",
+  "alternate_source": "https://download.geonames.org/export/dump/alternatenames/TJ.zip",
+  "retrieved": "2026-11-03",
+  "total": 2917,
+  "settlement_class": 2801,
+  "administrative": 116,
+  "by_feature": {
+    "PPL": 2582,
+    "ADM2": 75,
+    "PPLF": 8,
+    "PPLW": 22,
+    "PPLA2": 56,
+    "PPLX": 103,
+    "ADMD": 23,
+    "PPLQ": 16,
+    "ADM3": 13,
+    "PPLA": 3,
+    "ADM1": 5,
+    "PPLC": 1,
+    "PPLL": 9,
+    "PPLS": 1
+  },
+  "localized_names": {
+    "ru": 2763,
+    "tg": 449
+  },
+  "settlements_without_district": 2779,
+  "input_sha256": {
+    "TJ.zip": "dc962a852c921de9242d6997fdda551645c64a16e8596d3e6003009cd7984f41",
+    "TJ-alternate.zip": "487002ce2593a0f7b2a43e3342e94a9a9fc6026d77df94731274d2187201d0d1"
+  },
+  "name_overrides": {
+    "1220747": {
+      "ru": "Бохтар",
+      "tg": "Бохтар",
+      "source": "https://data.stat.tj/Home/show/348?lang=ru",
+      "note": "Modern city name; older GeoNames ru preferred name is Курган Тюбе."
+    },
+    "1221194": {
+      "tg": "Кӯлоб",
+      "source": "https://data.stat.tj/Home/show/348?lang=ru",
+      "note": "Cyrillic display name already present in the GeoNames alternative names; fixes Latin default language tag."
+    },
+    "8220958": {
+      "ru": "Кушониён",
+      "tg": "Кушониён",
+      "source": "https://data.stat.tj/Home/show/348?lang=ru",
+      "note": "Modern district label; coordinates and administrative identity unchanged."
+    },
+    "8221250": {
+      "ru": "Джалолиддини Балхи",
+      "tg": "Ҷалолиддини Балхӣ",
+      "source": "https://khovar.tj/rus/2017/01/letopis-lidera-natsii-2016/",
+      "note": "Former Kolkhozobod / Rumi district; modern district name. Alternative Latin search spelling is verified by the existing Rumi District identity. Coordinates unchanged."
+    }
+  },
+  "database_sha256": "8a55d6dd84fcb3a379447f1af931e9eb16504e6a93494b68e8d6d5ea16b0ea07"
+}

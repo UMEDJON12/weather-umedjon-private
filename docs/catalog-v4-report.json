@@ -1,0 +1,14 @@
+{
+  "version": 4,
+  "records": 4990,
+  "populated_places": 4836,
+  "countries_and_territories": 250,
+  "boundaries": {
+    "1": 5,
+    "2": 61,
+    "3": 27
+  },
+  "sqlite_sha256": "861445c5d0060bff5782a782eb2030431fbf4d2eee791126687954ac742b76f3",
+  "all_previous_ids_and_coordinates_preserved": true,
+  "renamed_id": "gn:1220862"
+}

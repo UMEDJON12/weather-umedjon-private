@@ -1,0 +1,13 @@
+<resources>
+<plurals name="degrees_c"><item quantity="one">%1$s градус Цельсия</item><item quantity="few">%1$s градуса Цельсия</item><item quantity="many">%1$s градусов Цельсия</item><item quantity="other">%1$s градуса Цельсия</item></plurals>
+<plurals name="degrees_f"><item quantity="one">%1$s градус Фаренгейта</item><item quantity="few">%1$s градуса Фаренгейта</item><item quantity="many">%1$s градусов Фаренгейта</item><item quantity="other">%1$s градуса Фаренгейта</item></plurals>
+<plurals name="percent_value"><item quantity="one">%1$s процент</item><item quantity="few">%1$s процента</item><item quantity="many">%1$s процентов</item><item quantity="other">%1$s процента</item></plurals>
+<plurals name="speed_kmh_value"><item quantity="one">%1$s километр в час</item><item quantity="few">%1$s километра в час</item><item quantity="many">%1$s километров в час</item><item quantity="other">%1$s километра в час</item></plurals>
+<plurals name="speed_ms_value"><item quantity="one">%1$s метр в секунду</item><item quantity="few">%1$s метра в секунду</item><item quantity="many">%1$s метров в секунду</item><item quantity="other">%1$s метра в секунду</item></plurals>
+<plurals name="speed_mph_value"><item quantity="one">%1$s миля в час</item><item quantity="few">%1$s мили в час</item><item quantity="many">%1$s миль в час</item><item quantity="other">%1$s мили в час</item></plurals>
+<plurals name="pressure_hpa_value"><item quantity="one">%1$s гектопаскаль</item><item quantity="few">%1$s гектопаскаля</item><item quantity="many">%1$s гектопаскалей</item><item quantity="other">%1$s гектопаскаля</item></plurals>
+<plurals name="pressure_mmhg_value"><item quantity="one">%1$s миллиметр ртутного столба</item><item quantity="few">%1$s миллиметра ртутного столба</item><item quantity="many">%1$s миллиметров ртутного столба</item><item quantity="other">%1$s миллиметра ртутного столба</item></plurals>
+<plurals name="millimeters_value"><item quantity="one">%1$s миллиметр</item><item quantity="few">%1$s миллиметра</item><item quantity="many">%1$s миллиметров</item><item quantity="other">%1$s миллиметра</item></plurals>
+<plurals name="centimeters_value"><item quantity="one">%1$s сантиметр</item><item quantity="few">%1$s сантиметра</item><item quantity="many">%1$s сантиметров</item><item quantity="other">%1$s сантиметра</item></plurals>
+<plurals name="kilometers_value"><item quantity="one">%1$s километр</item><item quantity="few">%1$s километра</item><item quantity="many">%1$s километров</item><item quantity="other">%1$s километра</item></plurals>
+</resources>

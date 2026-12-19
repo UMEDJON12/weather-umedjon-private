@@ -1,0 +1,1 @@
+{"exit_code": 1, "stdout": "Starting: Intent { cmp=com.umedjon.weather/.MainActivity }\nError type 3\nError: Activity class {com.umedjon.weather/com.umedjon.weather.MainActivity} does not exist.\n", "stderr": ""}

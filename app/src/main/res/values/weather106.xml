@@ -1,0 +1,11 @@
+<resources>
+    <string name="weather_fresh">Погода уже обновлена. Показан актуальный прогноз.</string>
+    <string name="local_api_pause">Действует временная пауза приложения.</string>
+    <string name="local_api_retry">Действует временная пауза приложения. Следующая попытка с %1$s.</string>
+    <string name="server_api_retry">Сервис погоды временно ограничил запросы. Следующая попытка с %1$s.</string>
+    <string name="api_diagnostics">Расход запросов</string>
+    <string name="api_summary">Сегодня по UTC. Отправлено HTTP-запросов: %1$d. Оценка расхода: %2$s единиц. Использован кэш: %3$d. Отклонено приложением: %4$d. Ответов сервера 429: %5$d. Расход рассчитан приложением приблизительно.</string>
+    <string name="api_last">Последнее успешное обновление погоды: %1$s.</string>
+    <string name="api_restriction">%1$s Следующая попытка с %2$s.</string>
+    <string name="api_no_restriction">Активной паузы нет.</string>
+</resources>

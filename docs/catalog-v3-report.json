@@ -1,0 +1,155 @@
+{
+  "version": 3,
+  "total": 4990,
+  "settlements": 4836,
+  "district_records": 86,
+  "jamoat_records": 40,
+  "regions": 5,
+  "administrative_unclassified": 23,
+  "settlements_with_region": 4832,
+  "settlements_with_district": 4672,
+  "settlements_with_jamoat": 388,
+  "unassigned": [
+    "gn:1221652",
+    "gn:1222122",
+    "gn:1514903",
+    "gn:11343875"
+  ],
+  "changed_links": [
+    {
+      "id": "gn:1514920",
+      "before": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15517408",
+        "parent": "osm:r15517408"
+      },
+      "after": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15525761",
+        "parent": "osm:r15525761"
+      }
+    },
+    {
+      "id": "gn:7567771",
+      "before": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15517408",
+        "parent": "osm:r15517408"
+      },
+      "after": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15525761",
+        "parent": "osm:r15525761"
+      }
+    },
+    {
+      "id": "gn:7567783",
+      "before": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15517408",
+        "parent": "osm:r15517408"
+      },
+      "after": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15525761",
+        "parent": "osm:r15525761"
+      }
+    },
+    {
+      "id": "gn:7567784",
+      "before": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15517408",
+        "parent": "osm:r15517408"
+      },
+      "after": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15525761",
+        "parent": "osm:r15525761"
+      }
+    },
+    {
+      "id": "gn:7567785",
+      "before": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15517408",
+        "parent": "osm:r15517408"
+      },
+      "after": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15525761",
+        "parent": "osm:r15525761"
+      }
+    },
+    {
+      "id": "gn:7568129",
+      "before": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15517408",
+        "parent": "osm:r15517408"
+      },
+      "after": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15525761",
+        "parent": "osm:r15525761"
+      }
+    },
+    {
+      "id": "osm:n10690028197",
+      "before": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15517408",
+        "parent": "osm:r15517408"
+      },
+      "after": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15525761",
+        "parent": "osm:r15525761"
+      }
+    },
+    {
+      "id": "osm:n10690028198",
+      "before": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15517408",
+        "parent": "osm:r15517408"
+      },
+      "after": {
+        "region_id": "gn:1221092",
+        "district_id": "gn:8213083",
+        "local_id": "osm:r15525761",
+        "parent": "osm:r15525761"
+      }
+    }
+  ],
+  "cleared_inconsistent_links": [],
+  "existing_ids_preserved": true,
+  "existing_coordinates_preserved": true,
+  "source": "GeoNames CC BY 4.0 + OpenStreetMap contributors ODbL 1.0; original Geofabrik snapshot 2026-11-02T21:21:26Z",
+  "known_source_conflict": {
+    "osm:r15525761": {
+      "admin_level": "8",
+      "name": "Ҷамоати деҳоти Роҳатӣ",
+      "name:en": "Asht Community of villages",
+      "name:tg": "Ҷамоати деҳоти Ашт",
+      "wikidata": "Q13202420"
+    }
+  },
+  "license": "ODbL-1.0 (GeoNames contents CC BY 4.0)",
+  "sha256": "584239e0242c94015f03651fee18125c8664f717212b9688a941957aac17b96d"
+}

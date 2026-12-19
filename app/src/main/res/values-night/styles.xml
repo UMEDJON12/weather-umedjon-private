@@ -1,0 +1,2 @@
+<resources><style name="Theme.Weather" parent="Theme.Material3.DayNight.NoActionBar">
+<item name="colorPrimary">#8DD4E9</item><item name="colorOnPrimary">#003543</item><item name="colorSecondary">#B3CED7</item><item name="colorOnSecondary">#20373F</item><item name="colorSurface">#10191E</item><item name="colorOnSurface">#E1EBEF</item><item name="colorOnSurfaceVariant">#BDCFD6</item><item name="colorOutlineVariant">#58717C</item><item name="android:fontFamily">sans</item><item name="android:windowActionModeOverlay">true</item></style></resources>

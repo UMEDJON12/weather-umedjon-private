@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.umedjon.weather.ForecastTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-03T20:30:15.665Z" hostname="2ea66239e673" time="0.008">
+  <properties/>
+  <testcase name="malformedArrayLengthsRejected" classname="com.umedjon.weather.ForecastTest" time="0.003"/>
+  <testcase name="corruptTimestampsDoNotCrashDateRendering" classname="com.umedjon.weather.ForecastTest" time="0.002"/>
+  <testcase name="invalidPlaceCannotEnterFavorites" classname="com.umedjon.weather.ForecastTest" time="0.001"/>
+  <testcase name="timezoneDateFilteringHandlesNewYorkDstOverlap" classname="com.umedjon.weather.ForecastTest" time="0.002"/>
+  <testcase name="nullValuesRemainMissingRatherThanZero" classname="com.umedjon.weather.ForecastTest" time="0.0"/>
+  <testcase name="dushanbeDateUsesDestinationRatherThanDeviceTimezone" classname="com.umedjon.weather.ForecastTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

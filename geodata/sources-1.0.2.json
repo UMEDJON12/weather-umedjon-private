@@ -1,0 +1,11 @@
+{
+  "osm": {
+    "url": "https://download.geofabrik.de/asia/tajikistan-latest.osm.pbf",
+    "snapshot": "2026-11-02T21:21:26Z",
+    "sha256": "9c9f7c0c1e63414d287fa58da3e335c67132b31518a9b4988ef346c664fe5841",
+    "license": "ODbL-1.0",
+    "subset": "tj-osm-subset.json"
+  },
+  "country_names": "Unicode CLDR via Babel 2.17.0 (see Unicode-License.txt)",
+  "geonames": "https://download.geonames.org/export/dump/"
+}

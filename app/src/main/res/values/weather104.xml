@@ -1,0 +1,58 @@
+<resources>
+    <string name="my_location">Моё местоположение</string>
+    <string name="retry_location">Повторить определение</string>
+    <string name="retry_name">Повторить поиск названия</string>
+    <string name="continue_weather">Показать погоду здесь</string>
+    <string name="resolving_location">Определяем название места</string>
+    <string name="location_name_missing">Координаты получены, но название места определить не удалось. Можно посмотреть погоду здесь, повторить поиск названия или выбрать место вручную.</string>
+    <string name="location_disabled">Геолокация выключена или недоступна. Включите её в настройках телефона или выберите место вручную.</string>
+    <string name="location_osm">Название определено по локальному каталогу и границам OpenStreetMap.</string>
+    <string name="location_android">Приблизительное название от службы геокодирования Android.</string>
+    <string name="location_saved">Сохранённое приблизительное название для точки поблизости.</string>
+    <string name="location_manual">Географическое название выбрано вручную.</string>
+    <string name="location_catalog">Название из географического каталога.</string>
+    <string name="location_coordinates">Прогноз для указанных координат.</string>
+    <string name="location_accuracy">Погрешность геолокации около %1$s метров.</string>
+    <string name="location_near">Рядом с населённым пунктом %1$s</string>
+    <string name="location_approximate">Примерное место: %1$s</string>
+    <string name="geographic_name">Географическое название: %1$s</string>
+    <string name="change_place_name">Изменить название места</string>
+    <string name="custom_place_name">Моё название места</string>
+    <string name="jamoat_name">Джамоат %1$s</string>
+    <string name="temperature_unavailable">Температурный прогноз на этот день пока недоступен</string>
+    <string name="forecast_partial">Прогноз на этот день неполный</string>
+    <string name="forecast_times">Время получения указано в подробностях каждого дня.</string>
+    <string name="hour_speech">Озвучивание почасового прогноза</string>
+    <string name="hour_brief">Краткое</string>
+    <string name="hour_detailed">Подробное</string>
+    <string name="weather_animation">Анимация погоды</string>
+    <string name="animation_off">Без анимации</string>
+    <string name="animation_low">Слабая</string>
+    <string name="animation_regular">Обычная</string>
+    <string name="w_rime_fog">Туман с изморозью</string>
+    <string name="w_drizzle_light">Очень мелкий дождь</string>
+    <string name="w_drizzle_medium">Мелкий дождь</string>
+    <string name="w_drizzle_heavy">Интенсивный мелкий дождь</string>
+    <string name="w_drizzle_ice_light">Слабый замерзающий мелкий дождь</string>
+    <string name="w_drizzle_ice_heavy">Интенсивный замерзающий мелкий дождь</string>
+    <string name="w_ice_rain_heavy">Сильный замерзающий дождь</string>
+    <string name="w_shower_light">Слабый кратковременный дождь</string>
+    <string name="w_shower_heavy">Сильный ливень</string>
+    <string name="w_snow_shower_heavy">Сильный кратковременный снегопад</string>
+    <string name="w_storm_heavy">Сильная гроза</string>
+    <string name="w_hail_heavy">Гроза с сильным градом</string>
+    <string-array name="months_genitive" translatable="false">
+        <item>января</item>
+        <item>февраля</item>
+        <item>марта</item>
+        <item>апреля</item>
+        <item>мая</item>
+        <item>июня</item>
+        <item>июля</item>
+        <item>августа</item>
+        <item>сентября</item>
+        <item>октября</item>
+        <item>ноября</item>
+        <item>декабря</item>
+    </string-array>
+</resources>

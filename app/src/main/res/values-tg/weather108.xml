@@ -1,0 +1,23 @@
+<resources>
+    <string name="live_preview_open">Садоҳои табиатро гӯш кардан</string>
+    <string name="live_preview_title">Садоҳои табиат</string>
+    <string name="live_preview_intro">Ҳамаи садоҳое, ки дар обу ҳавои зинда истифода мешаванд. Гӯш кардан обу ҳавои зиндаро фаъол намекунад ва танзимоти онро тағйир намедиҳад. Ҳар садо баъди тақрибан 15 сония худкор, бо тугмаи «Боздоштан» ё ҳангоми баромадан аз ин экран қатъ мешавад.</string>
+    <string name="live_preview_volume">Баландии садо ҳангоми гӯш кардан</string>
+    <string name="live_preview_volume_value">Баландии садо ҳангоми гӯш кардан, %1$d фоиз</string>
+    <string name="preview_play">Гӯш кардан</string>
+    <string name="preview_stop">Боздоштан</string>
+    <string name="preview_play_named">%1$s, гӯш кардан</string>
+    <string name="preview_stop_named">%1$s, боздоштан</string>
+    <string name="preview_state_playing">Гӯш карда мешавад</string>
+    <string name="preview_state_stopped">Боздошта шуд</string>
+    <string name="nature_birds_title">Овози парандагон</string>
+    <string name="nature_birds_summary">Ҳавои соф ё камабр дар рӯз бо шамоли суст.</string>
+    <string name="nature_rain_title">Садои борон</string>
+    <string name="nature_rain_summary">Намнокии сабук, борон, борони ях ва сел.</string>
+    <string name="nature_wind_title">Садои шамол</string>
+    <string name="nature_wind_summary">Абрнокӣ, туман, шаб ва шамоли қавӣ. Зимистон барои барфи сардида — «шамоли зимистонӣ» истифода мешавад.</string>
+    <string name="nature_storm_title">Борон бо раъду барқ</string>
+    <string name="nature_storm_summary">Раъду барқ ва сел: борон бо раъди хомӯш.</string>
+    <string name="nature_extra_title">Садои иловагии табиат</string>
+    <string name="nature_extra_summary">Садои иловагӣ, ки ба обу ҳавои зинда пайваст шудааст.</string>
+</resources>

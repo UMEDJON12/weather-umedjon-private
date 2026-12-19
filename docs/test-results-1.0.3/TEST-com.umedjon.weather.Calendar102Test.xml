@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.umedjon.weather.Calendar102Test" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-03T20:30:13.155Z" hostname="2ea66239e673" time="0.019">
+  <properties/>
+  <testcase name="fourLiveProviderSnapshotsAgreeWithCalendarDates" classname="com.umedjon.weather.Calendar102Test" time="0.014"/>
+  <testcase name="fullDayHas23or25HoursAtDstAnd24InTajikistan" classname="com.umedjon.weather.Calendar102Test" time="0.002"/>
+  <testcase name="hourlyMidnightAndDay16AreNotTruncated" classname="com.umedjon.weather.Calendar102Test" time="0.002"/>
+  <testcase name="fixedOffsetDailyDatesRemainCorrectAcrossDstTransition" classname="com.umedjon.weather.Calendar102Test" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

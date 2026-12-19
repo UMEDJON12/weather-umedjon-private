@@ -1,0 +1,80 @@
+[
+  {
+    "suite": "com.umedjon.weather.Alerts103Test",
+    "tests": 2,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.Calendar103Test",
+    "tests": 2,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.AndroidUiTest",
+    "tests": 16,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.Calendar102Test",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.Preservation103Test",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.PolicyTest",
+    "tests": 7,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.Catalog102Test",
+    "tests": 12,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.Insets103Test",
+    "tests": 11,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.ForecastTest",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.Behaviour103Test",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.Render102Test",
+    "tests": 2,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.Render103Test",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0
+  },
+  {
+    "suite": "com.umedjon.weather.Network103Test",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0
+  }
+]

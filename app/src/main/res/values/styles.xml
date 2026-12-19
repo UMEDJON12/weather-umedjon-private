@@ -1,0 +1,8 @@
+<resources>
+ <style name="Theme.Weather" parent="Theme.Material3.DayNight.NoActionBar">
+  <item name="colorPrimary">#086A84</item><item name="colorOnPrimary">#FFFFFF</item>
+  <item name="colorSecondary">#3D6473</item><item name="colorOnSurface">#192C33</item><item name="colorOnSurfaceVariant">#40575F</item><item name="colorSurface">#F6FAFC</item><item name="android:fontFamily">sans</item>
+  <item name="android:windowLightStatusBar">false</item><item name="android:statusBarColor">#093448</item>
+  <item name="android:windowActionModeOverlay">true</item>
+ </style>
+</resources>

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "total": 4989,
+  "settlements": 4836,
+  "administrative": 153,
+  "administrative_unclassified": 23,
+  "osm_admin_boundaries": 93,
+  "osm_nodes_within_country": 2881,
+  "osm_nodes_matched_to_existing": 846,
+  "osm_nodes_added": 2035,
+  "settlements_with_district": 4672,
+  "settlements_with_jamoat": 388,
+  "districts_with_settlements": 61,
+  "admin_by_level": {
+    "2": 86,
+    "3": 39,
+    "1": 5
+  },
+  "country": "TJ",
+  "license": "ODbL-1.0 (GeoNames contents CC BY 4.0)",
+  "source": "GeoNames + OpenStreetMap contributors, Geofabrik extract 2026-11-02T21:21:26Z",
+  "matching": "GeoNames ID/Wikidata; unique compatible name within 700m with ambiguity margin 200m; administrative links by polygon containment, not nearest point",
+  "sha256": "8561ef5de2d8a3454ef081709edf5a9e7d89f3cc74c087fb96c262864d8c938f"
+}

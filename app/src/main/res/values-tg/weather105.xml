@@ -1,0 +1,12 @@
+<resources>
+    <string name="refresh_wait_minutes">Обу ҳаво ба наздикӣ санҷида шуд. То навсозии навбатӣ на бештар аз %1$d дақиқа.</string>
+    <string name="timeout">Хадамоти обу ҳаво сари вақт ҷавоб надод. Баъдтар навсозиро такрор кунед.</string>
+    <string name="dns_error">Суроғаи шабакавии хадамоти обу ҳаво ёфт нашуд. Баъдтар такрор кунед.</string>
+    <string name="saved_forecast">Пешгӯии захирашуда нишон дода шудааст.</string>
+    <string name="cached_at">Пешгӯии захирашуда нишон дода шудааст. Навсозии охирин %1$s.</string>
+    <string name="location_district">Ноҳияи %1$s</string>
+    <string name="location_region">Минтақаи %1$s</string>
+    <string name="location_country">Кишвари %1$s</string>
+    <string name="offline">Пайвасти интернет нест.</string>
+    <string name="retry_available">Акнун метавонед навсозиро такрор кунед.</string>
+</resources>
