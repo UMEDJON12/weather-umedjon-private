@@ -83,14 +83,74 @@ jobs:
           "$BUILD_TOOLS/apksigner" verify --print-certs "$APK"
           "$BUILD_TOOLS/aapt2" dump badging "$APK" | sed -n '1,20p'
           [[ "$TAG" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]]
+          VERSION_NAME=$(awk -F'"' '/versionName/ {print $2; exit}' app/build.gradle.kts)
           FILE="$RUNNER_TEMP/Weather-UMEDJON-${TAG}.apk"
           cp "$APK" "$FILE"
           echo "apk=$FILE" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION_NAME" >> "$GITHUB_OUTPUT"
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
 
-      - name: Remove signing files
+      - name: Prepare private source and signing backup
+        if: ${{ inputs.publish_private_release }}
+        env:
+          VERSION: ${{ steps.verify.outputs.version }}
+          WEATHER_RELEASE_CERT_PEM_B64: ${{ secrets.WEATHER_RELEASE_CERT_PEM_B64 }}
+          WEATHER_RECOVERY_TXT_B64: ${{ secrets.WEATHER_RECOVERY_TXT_B64 }}
+        run: |
+          set -euo pipefail
+          umask 077
+          [[ "$VERSION" =~ ^[A-Za-z0-9][A-Za-z0-9._+-]*$ ]]
+          dir="$RUNNER_TEMP/private-backup"
+          mkdir -m 700 "$dir"
+          archive="$dir/Weather-UMEDJON-$VERSION-Full-Source-PRIVATE.zip"
+          # Only committed source at the build SHA plus explicitly listed signing files.
+          git archive --format=zip -o "$archive" "$GITHUB_SHA" -- . \
+            ':(exclude,glob)**/build/**' ':(exclude,glob)**/.gradle/**' \
+            ':(exclude,glob)**/.dart_tool/**' ':(exclude,glob)**/.cache/**'
+          python3 -I - "$archive" <<'PY'
+          import base64, os, sys, zipfile
+          from pathlib import Path
+          with zipfile.ZipFile(sys.argv[1], "a") as backup:
+              for path in map(Path, ['keystore.properties', 'signing/Weather-UMEDJON-Signing-Key.p12']):
+                  if path.is_symlink() or not path.is_file() or not path.stat().st_size:
+                      raise SystemExit("Missing or invalid signing file")
+                  backup.write(path)
+              data = base64.b64decode(os.environ["WEATHER_RECOVERY_TXT_B64"])
+              if not data:
+                  raise SystemExit("Missing signing backup file")
+              backup.writestr("signing/recovery.txt", data)
+              data = base64.b64decode(os.environ["WEATHER_RELEASE_CERT_PEM_B64"])
+              if not data:
+                  raise SystemExit("Missing signing backup file")
+              backup.writestr("signing/release-cert.pem", data)
+          PY
+
+      - name: Upload only to the private backup repository
+        if: ${{ inputs.publish_private_release }}
+        env:
+          GH_TOKEN: ${{ secrets.PRIVATE_BACKUP_TOKEN }}
+          TAG: ${{ steps.verify.outputs.tag }}
+          VERSION: ${{ steps.verify.outputs.version }}
+        run: |
+          set -euo pipefail
+          : "${GH_TOKEN:?Missing backup token}"
+          vault=UMEDJON12/umedjon-private-backups
+          [[ "$TAG" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]]
+          ref="weather-$TAG"
+          archive="$RUNNER_TEMP/private-backup/Weather-UMEDJON-$VERSION-Full-Source-PRIVATE.zip"
+          test -s "$archive"
+          # Reject a renamed, replaced or non-private destination.
+          [[ "$(gh api "repos/$vault" --jq '.id == 1504704130 and .private and .visibility == "private" and .full_name == "UMEDJON12/umedjon-private-backups"')" == true ]]
+          if gh release view "$ref" -R "$vault" >/dev/null 2>&1; then
+            gh release upload "$ref" "$archive" -R "$vault" --clobber
+          else
+            gh release create "$ref" "$archive" -R "$vault" --title "$ref" --notes "$GITHUB_REPOSITORY@$GITHUB_SHA"
+          fi
+          echo "https://github.com/$vault/releases/tag/$ref" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Remove signing files and private backup
         if: always()
-        run: rm -rf -- signing keystore.properties
+        run: rm -rf -- "$RUNNER_TEMP/private-backup" signing keystore.properties
 
       - name: Publish signed APK
         if: ${{ inputs.publish_private_release }}
