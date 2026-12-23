@@ -1,6 +1,6 @@
 """Upload the already published release files to the private Telegram forum."""
 import asyncio
-import hashlib
+import html
 import logging
 import os
 import re
@@ -45,8 +45,7 @@ def version(apk):
         stderr=subprocess.DEVNULL, timeout=60, env={"PATH": os.environ["PATH"]},
     )
     package = next(line for line in badging.splitlines() if line.startswith("package:"))
-    fields = dict(re.findall(r"(versionName|versionCode)='([^']+)'", package))
-    return f"{fields['versionName']} ({int(fields['versionCode'])})"
+    return re.search(r"\bversionName='([^']+)'", package)[1]
 
 
 async def destination(client, chat_id, topic_id, app):
@@ -80,10 +79,7 @@ async def main():
     topic_id = int(os.environ["TG_ARCHIVE_TOPIC_ID"])
     apk, archive = release_files()
     label = f"{app} {version(apk)}"
-    digest = hashlib.sha256()
-    with apk.open("rb") as data:
-        for chunk in iter(lambda: data.read(1024 * 1024), b""):
-            digest.update(chunk)
+    source_caption = f"{label} — исходный код и ключи"
     run = (f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}"
            f"/actions/runs/{os.environ['GITHUB_RUN_ID']}")
     client = TelegramClient(
@@ -98,8 +94,8 @@ async def main():
         await destination(client, chat_id, topic_id, app)
         for path, mime, caption in (
             (apk, "application/vnd.android.package-archive",
-             f"{label}\nSHA-256 {digest.hexdigest()}\n{run}"),
-            (archive, "application/zip", f"{label} · Full Source PRIVATE\n{run}"),
+             f'{html.escape(label)}\n<a href="{html.escape(run)}">Сборка на GitHub</a>'),
+            (archive, "application/zip", html.escape(source_caption)),
         ):
             filename = path.name.replace("-full-source.zip", "-Full-Source-PRIVATE.zip")
             upload = await client.upload_file(str(path), file_name=filename)
@@ -108,7 +104,7 @@ async def main():
             message = await client.send_file(
                 group, upload, force_document=True, mime_type=mime,
                 attributes=[types.DocumentAttributeFilename(filename)],
-                caption=caption, parse_mode=None, reply_to=topic_id,
+                caption=caption, parse_mode="html", reply_to=topic_id,
             )
             if not message or not message.document or message.document.size != path.stat().st_size:
                 raise RuntimeError("File delivery not confirmed")
