@@ -20,7 +20,11 @@ permissions:
 jobs:
   build-release:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Never connect the same Telegram session from two runners at once.
+    concurrency:
+      group: tg-archive-${{ inputs.publish_private_release && 'release' || github.run_id }}
+      queue: max
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -147,6 +151,39 @@ jobs:
             gh release create "$ref" "$archive" -R "$vault" --title "$ref" --notes "$GITHUB_REPOSITORY@$GITHUB_SHA"
           fi
           echo "https://github.com/$vault/releases/tag/$ref" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Install isolated Telegram dependencies
+        if: ${{ inputs.publish_private_release && github.ref == 'refs/heads/main' }}
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          set -euo pipefail
+          venv="$RUNNER_TEMP/tg-archive"
+          python3 -I -m venv "$venv"
+          "$venv/bin/python" -I -m pip install --disable-pip-version-check --no-cache-dir --require-hashes -r /dev/stdin <<'DEPS'
+          telethon==1.46.0 --hash=sha256:c56e55e4a1f95fde556fe13459a542fc758e8ba501c0bf76f2fc5d8409fa81cb
+          pyaes==1.6.1 --hash=sha256:02c1b1405c38d3c370b085fb952dd8bea3fadcee6411ad99f312cc129c536d8f
+          rsa==4.9.1 --hash=sha256:68635866661c6836b8d39430f97a996acbd61bfa49406748ea243539fe239762
+          pyasn1==0.6.5 --hash=sha256:4017b0fce125096b8573b39c989fdb1a4b19cf761e683398184550fea0e66587
+          DEPS
+          "$venv/bin/python" -I -m pip install --disable-pip-version-check --no-cache-dir --only-binary=:all: --require-hashes -r /dev/stdin <<'FAST' || echo "Using Telethon without cryptg"
+          cryptg==0.6.1 --hash=sha256:2796055bcb73f901c7cdce0ed038bc166ad356b34a0fe9df7318d78404bc83b4 --hash=sha256:1eec66bb14aa4c030c7b191542e3fd52b9218a5c8d9b41a38830e1b9c4bd3f8f
+          FAST
+
+      - name: Archive APK and Full Source to Telegram
+        if: ${{ inputs.publish_private_release && github.ref == 'refs/heads/main' }}
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          APP_NAME: "Погода UMEDJON"
+          VERIFIED_APK: ${{ steps.verify.outputs.apk }}
+          SOURCE_DIR: ${{ runner.temp }}/private-backup
+          TG_ARCHIVE_API_ID: ${{ secrets.TG_ARCHIVE_API_ID }}
+          TG_ARCHIVE_API_HASH: ${{ secrets.TG_ARCHIVE_API_HASH }}
+          TG_ARCHIVE_SESSION: ${{ secrets.TG_ARCHIVE_SESSION }}
+          TG_ARCHIVE_CHAT_ID: ${{ secrets.TG_ARCHIVE_CHAT_ID }}
+          TG_ARCHIVE_TOPIC_ID: ${{ secrets.TG_ARCHIVE_TOPIC_ID }}
+        run: '"$RUNNER_TEMP/tg-archive/bin/python" -I .github/scripts/archive_telegram.py'
 
       - name: Remove signing files and private backup
         if: always()
